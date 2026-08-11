@@ -13,13 +13,24 @@ nav {
     background-color: #8B4513; /* SaddleBrown */
     padding: 15px 0;
     border-radius: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 20px; 
+
+     /* task : align navbar at bottom */
+  /* position: fixed;   /* keeps it visible while scrolling */
+  /* bottom: 0;         /* anchors it to the bottom */
+  /* left: 0;
+  width: 100%;       /* spans across the page */
+  /* background-color: #333;  */ */ */
+
 }
 
 nav ul {
     list-style: none;
     padding: 0;
     margin: 0;
+    /* align-items: self-end;
+    /* justify-content: flex-end; */ 
+    flex:auto
 }
 
 nav ul li {
