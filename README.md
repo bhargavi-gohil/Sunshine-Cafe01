@@ -1,15 +1,15 @@
 # ☀️ Sunshine Cafe 01
 
-A static web project built with **HTML & CSS**, showcasing a modern café landing page with clean design and responsive layout.
+A static web project built with **HTML & CSS**, showcasing a modern café landing page with clean design, responsive layout, and beginner‑friendly structure.
 
 ---
 
 ## 🚀 Features
-- Beautiful café-themed homepage
+- Elegant café‑themed homepage
 - Responsive design using **Flexbox**
 - Menu section with styled cards
 - Contact and location details
-- Simple, beginner-friendly project structure
+- Lightweight and easy to customize
 
 ---
 
@@ -17,6 +17,7 @@ A static web project built with **HTML & CSS**, showcasing a modern café landin
 - **HTML5** – semantic structure
 - **CSS3 (Flexbox)** – layout and styling
 - **Version Control:** Git & GitHub
+- **Hosting:** GitHub Pages
 
 ---
 
