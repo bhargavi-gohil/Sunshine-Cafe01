@@ -2,6 +2,8 @@
 
 A static web project built with **HTML & CSS**, showcasing a modern café landing page with clean design, responsive layout, and beginner‑friendly structure.
 
+This repository contains a lightweight, responsive demo landing page for a fictional café; it's intended as a beginner-friendly example of HTML/CSS layout and styling.
+
 ---
 
 ## 🚀 Features
